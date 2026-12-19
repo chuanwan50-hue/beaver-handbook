@@ -6,11 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/chuanwan50-hue/beaver-handbook/releases/download/v1.1.0/Beaver-Handbook-1.1.0.zip"><img src="docs/home/download.png" height="40" alt="下载分享版 v1.1.0"></a>&nbsp;&nbsp;
+  <a href="https://github.com/chuanwan50-hue/beaver-handbook/releases/download/v1.1.3/Beaver-Handbook-1.1.3.zip"><img src="docs/home/download.png" height="40" alt="下载分享版 v1.1.3"></a>&nbsp;&nbsp;
   <a href="RULES.md"><img src="docs/home/copy.png" height="40" alt="打开八节通用规则，复制到 AI 对话"></a>
 </p>
 
-<p align="center"><sub>分享版 v1.1.0　·　无需安装　·　网页和客户端都能用</sub></p>
+<p align="center"><sub>分享版 v1.1.3　·　无需安装　·　网页和客户端都能用</sub></p>
 
 <p align="center">
 <picture>
