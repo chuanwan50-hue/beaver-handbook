@@ -6,13 +6,13 @@
 </p>
 
 <p align="center">
-  <a href="https://beava.pages.dev/download/handbook/v1.1.3/share"><img src="docs/home/download.png" height="40" alt="下载分享版 v1.1.3"></a>&nbsp;&nbsp;
+  <a href="https://github.com/chuanwan50-hue/beaver-handbook/releases/download/v1.1.5/Beaver-Handbook-1.1.5.zip"><img src="docs/home/download.png" height="40" alt="下载分享版 v1.1.5"></a>&nbsp;&nbsp;
   <a href="RULES.md"><img src="docs/home/copy.png" height="40" alt="打开八节通用规则，复制到 AI 对话"></a>
 </p>
 
-<p align="center"><sub>上方按钮提供中文文件名　·　<a href="https://beava.pages.dev/SHA256-v0.1.17-v1.1.3.txt">核对文件</a>　·　GitHub 备用下载（英文文件名）　<a href="https://github.com/chuanwan50-hue/beaver-handbook/releases/download/v1.1.3/Beaver-Handbook-1.1.3.zip">分享版</a></sub></p>
+<p align="center"><sub><a href="https://github.com/chuanwan50-hue/beaver-handbook/releases/download/v1.1.5/SHA256SUMS.txt">核对文件</a>　·　<a href="https://beava.pages.dev/">访问官网</a></sub></p>
 
-<p align="center"><sub>分享版 v1.1.3　·　无需安装　·　网页和客户端都能用</sub></p>
+<p align="center"><sub>分享版 v1.1.5　·　无需安装　·　网页和客户端都能用</sub></p>
 
 <p align="center">
 <picture>

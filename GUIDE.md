@@ -25,6 +25,6 @@
 
 ## 下载分享版与多模型协作
 
-[下载分享版 1.1.3](https://github.com/chuanwan50-hue/beaver-handbook/releases/download/v1.1.3/Beaver-Handbook-1.1.3.zip)，解压就能复制规则。
+[下载分享版 1.1.5](https://github.com/chuanwan50-hue/beaver-handbook/releases/download/v1.1.5/Beaver-Handbook-1.1.5.zip)，解压就能复制规则。
 
 搭配[河狸工坊](https://github.com/chuanwan50-hue/beaver-workshop)时，确认哪些材料可以交给帮手。查件只用原编号，视频生成逐单核准。详见[原聊天协作](分享版/03-在原聊天里协作.md)。
